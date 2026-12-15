@@ -16,7 +16,7 @@ Eighteen free, analog-inspired plugins for macOS (Audio Unit / AUv2): eight comp
 | **TUBEKI** | opto tube compressor |
 | **FAIREKI** | variable-mu limiter with LAT/VERT |
 | **DYNEKI-6** | six-band character EQ (BRIT / PUNCH), M/S and an ultra-clean one-knob auto COMP — separate installer |
-| **SATEKI** | soft tube air enhancer (three tube stages, 5–16 kHz) — separate installer |
+| **SATEKI** | clean three-knob air enhancer (3–16 kHz, optional TUBE saturation) — separate installer |
 | **TAPEKI** | analog tape machine (STUDIO / MASTER / CASSETTE, hysteresis tape model, spinning reels) — separate installer |
 | **LIMEKI** | density & clean limiter (analog-style density + the EK1 two-stage true-peak limiter, AUTO −14 LUFS) — separate installer |
 | **EK1** | one-knob-per-job mastering chain (AIR / FOCUS / BASS PUNCH, PUSH density, two-stage VOLUME limiter, TRANSIENT, WIDTH, AUTO −14 LUFS) — separate installer |
